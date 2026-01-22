@@ -1,0 +1,12 @@
+{
+  "name": "todo-list-app",
+  "version": "1.0.0",
+  "description": "todo-list-app/ ├── .github/ │   └── workflows/ │       └── ci.yml ├── src/ │   ├── assets/ │   │   ├── css/ │   │   │   ├── reset.css │   │   │   ├── variables.css │   │   │   └── main.css │   │   └── icons/ │   ├── js/ │   │   ├── core/ │   │   │   ├── TodoManager.js │   │   │   ├── StorageService.js │   │   │   └── EventDispatcher.js │   │   ├── ui/ │   │   │   ├── TodoRenderer.js │   │   │   ├── FormHandler.js │   │   │   └── FilterManager.js │   │   ├── utils/ │   │   │   ├── helpers.js │   │   │   ├── validators.js │   │   │   └── constants.js │   │   └── app.js │   └── index.html ├── tests/ │   ├── unit/ │   │   ├── TodoManager.test.js │   │   └── StorageService.test.js │   └── integration/ ├── docs/ │   ├── API.md │   └── ARCHITECTURE.md ├── .gitignore ├── .eslintrc.json ├── .prettierrc ├── package.json ├── README.md ├── webpack.config.js (ou vite.config.js) └── jest.config.**js**",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
